@@ -1,4 +1,12 @@
 .carousel-container {
   overflow: hidden;
-  height: 250px;
+  height: 300px;
+}
+
+.movie-slider {
+  position: relative;
+}
+
+.movie-slider:hover {
+  z-index: 10;
 }

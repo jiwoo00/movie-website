@@ -1,0 +1,249 @@
+.movie-page {
+  padding-top: 48px;
+  padding-bottom: 72px;
+}
+
+.filter-panel {
+  position: sticky;
+  top: 24px;
+  overflow: hidden;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(229, 9, 20, 0.22),
+      transparent 38%
+    ),
+    linear-gradient(145deg, #17181d, #0d0e12);
+  box-shadow: 0 24px 60px rgba(13, 14, 18, 0.24);
+  color: #fff;
+}
+
+.filter-heading {
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.filter-eyebrow,
+.results-heading > div > span {
+  color: #e50914;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.filter-heading h2 {
+  margin: 8px 0;
+  font-size: 1.65rem;
+  font-weight: 750;
+}
+
+.filter-heading p {
+  margin: 0;
+  color: #9ea1aa;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.rating-control {
+  padding-top: 26px;
+}
+
+.rating-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.rating-label-row label {
+  margin: 0;
+  color: #d7d8dc;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.rating-value {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  place-items: center;
+  border: 1px solid rgba(229, 9, 20, 0.45);
+  border-radius: 50%;
+  background: rgba(229, 9, 20, 0.16);
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.rating-control .form-range {
+  cursor: pointer;
+}
+
+.rating-control .form-range::-webkit-slider-thumb {
+  background: #e50914;
+}
+
+.rating-control .form-range::-moz-range-thumb {
+  background: #e50914;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  color: #747780;
+  font-size: 0.73rem;
+}
+
+.quick-ratings {
+  padding: 24px 0;
+}
+
+.quick-ratings > span {
+  display: block;
+  margin-bottom: 10px;
+  color: #747780;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.quick-ratings > div {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.quick-ratings button {
+  padding: 8px 0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #c7c8cd;
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.quick-ratings button:hover,
+.quick-ratings button.active {
+  border-color: #e50914;
+  background: #e50914;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.filter-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.filter-summary > div {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.filter-summary strong {
+  font-size: 1.4rem;
+}
+
+.filter-summary span {
+  color: #747780;
+  font-size: 0.82rem;
+}
+
+.reset-filter {
+  padding: 0;
+  color: #ff5961;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.reset-filter:hover {
+  color: #fff;
+}
+
+.results-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+
+.results-heading h1 {
+  margin: 6px 0 0;
+  font-size: clamp(1.65rem, 3vw, 2.4rem);
+  font-weight: 780;
+}
+
+.result-badge {
+  padding: 8px 14px;
+  border: 1px solid #e3e4e8;
+  border-radius: 999px;
+  background: #fff;
+  color: #71747c;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.movie-column {
+  margin-bottom: 24px;
+}
+
+.movie-pagination {
+  justify-content: center;
+  margin: 18px 0 0;
+  gap: 6px;
+}
+
+.movie-pagination .page-link {
+  min-width: 40px;
+  border: 1px solid #e3e4e8;
+  border-radius: 10px !important;
+  color: #41434a;
+  font-weight: 700;
+  text-align: center;
+}
+
+.movie-pagination .page-item.active .page-link {
+  border-color: #e50914;
+  background: #e50914;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(229, 9, 20, 0.25);
+}
+
+.movie-pagination .page-item.disabled .page-link {
+  color: #adb0b7;
+}
+
+@media (max-width: 991px) {
+  .filter-panel {
+    position: static;
+  }
+
+  .movie-page {
+    padding-top: 28px;
+  }
+}
+
+@media (max-width: 575px) {
+  .filter-panel {
+    padding: 22px;
+  }
+
+  .results-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .result-badge {
+    white-space: nowrap;
+  }
+}

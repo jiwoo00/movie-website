@@ -44,6 +44,7 @@ const MovieCard = ({ movie }) => {
             />
             {movie.vote_average}
             <span style={{ marginLeft: "5px" }}>👥{movie.popularity}</span>
+            <br></br>
             {movie.adult ? (
               <span className="over18">Over18</span>
             ) : (
