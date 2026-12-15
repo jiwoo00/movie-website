@@ -7,7 +7,6 @@ import "./App.css";
 import { Route, Routes } from "react-router-dom";
 import Applayout from "./layout/AppLayout";
 import MoviePage from "./pages/Movies/MoviePage";
-import MovieDetailPage from "./pages/MovieDetail/MovieDetailPage";
 import Homepage from "./pages/Homepage/Homepage";
 import MovieLink from "./pages/MovieLink/MovieLink";
 
@@ -20,8 +19,6 @@ function App() {
 
         <Route path="movies">
           <Route index element={<MoviePage />} />
-
-          <Route path=":id" element={<MovieDetailPage />} />
         </Route>
       </Route>
     </Routes>
