@@ -1,4 +1,10 @@
-# React + Vite
+# Movie Website
+
+Movie listings, search, and details use The Movie Database (TMDB). The browser calls `/api/tmdb` on the same site; the Netlify Function reads `TMDB_READ_ACCESS_TOKEN` at runtime. Configure it with a TMDB API Read Access Token in the Functions scope. Do not store the token in the repository or prefix it with `VITE_`, which exposes it to the browser.
+
+For local development, run `npm ci` and `netlify dev --port 8889` with the token available in the local Netlify Dev context. Running plain Vite does not serve the movie API.
+
+## React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
