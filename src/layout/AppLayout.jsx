@@ -11,7 +11,9 @@ const AppLayout = () => {
   const navigate = useNavigate();
   const searchByKeyword = (event) => {
     event.preventDefault();
-    navigate(`/movies?q=${keyword}`);
+    const searchKeyword = keyword.trim();
+    const searchParams = new URLSearchParams({ q: searchKeyword });
+    navigate(searchKeyword ? `/movies?${searchParams}` : "/movies");
     setKeyword("");
   };
   return (
